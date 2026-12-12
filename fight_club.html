@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бійцівський клуб — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/fight_club.jpg" alt="Бійцівський клуб">
+
+            <div class="film-info">
+                <h1>Бійцівський клуб</h1>
+
+                <p class="film-meta">1999 • 139 хв • Художній фільм</p>
+
+                <p class="rating">★ 9.7 / 10</p>
+
+                <p><strong>Режисер:</strong> Девід Фінчер</p>
+
+                <p><strong>Актори:</strong> Бред Пітт, Едвард Нортон</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    Головний герой — звичайний офісний працівник, який страждає від безсоння та незадоволений своїм життям. Під час однієї з робочих поїздок він знайомиться з харизматичним Тайлером Дерденом, який має зовсім інші погляди на життя. Разом вони створюють таємний бійцівський клуб, де чоловіки можуть позбутися накопиченої напруги та відчути свободу. З часом клуб стає дедалі популярнішим, а його діяльність виходить з-під контролю. Головний герой починає усвідомлювати, що події навколо нього набагато складніші, ніж здавалися спочатку.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="fight_club">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Андрій</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Спочатку думав, що це буде звичайний фільм про бійки, але він виявився набагато глибшим. Сподобалася атмосфера, діалоги та гра Бреда Пітта й Едварда Нортона. Сюжет поступово стає все цікавішим, а фінал взагалі змінює сприйняття всього фільму. Після перегляду ще довго думав над деякими моментами. Фільм точно не для всіх, але хоча б раз його варто подивитися.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Максим</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Один із моїх улюблених фільмів Девіда Фінчера. Дуже подобається похмура атмосфера, стиль зйомки та те, як поступово розкривається головний герой. Фільм цікаво показує проблеми суспільства споживання, пошуку власної особистості та незадоволеності життям. Окремо хочеться відзначити акторську гру та несподіваний сюжетний поворот. Під час повторного перегляду помічаєш багато деталей, на які раніше не звертав уваги.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олександр</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Довго відкладав перегляд цього фільму, а тепер розумію, чому він став культовим. Чудові діалоги, харизматичні персонажі та дуже незвичайна подача історії. Бред Пітт і Едвард Нортон зіграли свої ролі просто чудово. Найбільше сподобалося те, як після фіналу починаєш зовсім інакше сприймати попередні сцени. Незважаючи на рік виходу, фільм досі виглядає актуальним. Однозначно вартий уваги.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>

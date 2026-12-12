@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шрек — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/shrek.jfif" alt="Шрек">
+
+            <div class="film-info">
+                <h1>Шрек</h1>
+
+                <p class="film-meta">2001 • 90 хв • Мультиплікаційний фільм</p>
+
+                <p class="rating">★ 10.0 / 10</p>
+
+                <p><strong>Режисер:</strong> Ендрю Адамсон</p>
+
+                <p><strong>Актори озвучення:</strong> Майк Маєрс, Едді Мерфі</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    Шрек — зелений огр, який живе на болоті та понад усе цінує спокій і самотність. Одного дня його домівку заповнюють казкові персонажі, яких вигнав зі свого королівства лорд Фаркуад. Щоб повернути собі болото, Шрек погоджується виконати завдання — врятувати принцесу Фіону з вежі, яку охороняє дракон. Разом із балакучим Віслюком він вирушає у подорож, сповнену небезпек, пригод та кумедних ситуацій. Поступово Шрек відкриває для себе справжню дружбу та розуміє, що зовнішність не визначає, якою є людина насправді.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="shrek">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Андрій</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Один із моїх улюблених мультфільмів дитинства. Передивлявся його вже багато разів, але він досі не набридає. Особливо подобаються жарти Віслюка та його діалоги зі Шреком. З віком починаєш помічати більше жартів, яких раніше не розумів. Музика теж чудова і дуже добре підходить до мультфільму. Для мене це справжня класика, яку завжди приємно передивитися.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Марія</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Обожнюю цей мультфільм ще з дитинства. Дуже подобається історія Шрека та Фіони, особливо те, як поступово змінюються їхні стосунки. Тут чудово поєднуються гумор, романтика та пригоди. Окремо хочеться відзначити саундтрек, який ідеально доповнює атмосферу мультфільму. Навіть через стільки років дивитися його так само цікаво.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>

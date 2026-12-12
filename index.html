@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMedia — Електронна медіатека фільмів</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="#" data-category="fiction">Художні</a>
+            <a href="#" data-category="documentary">Неігрові</a>
+            <a href="#" data-category="animation">Мультиплікаційні</a>
+            <a href="#" id="bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>Електронна медіатека фільмів</h1>
+            <p>Відкривай світ кіно, знаходь улюблені фільми та створюй власну колекцію.</p>
+        </section>
+
+        <section class="catalog">
+            <h2>Каталог фільмів</h2>
+
+            <div class="film-grid" id="film-grid">
+
+                <a href="interstellar.html" class="film-card" data-category="fiction">
+                    <img loading="lazy" src="images/interstellar.jpg" alt="Інтерстеллар">
+                    <h3>Інтерстеллар</h3>
+                    <p>2014 • 169 хв</p>
+                </a>
+
+                <a href="inception.html" class="film-card" data-category="fiction">
+                    <img loading="lazy" src="images/inception.jpg" alt="Початок">
+                    <h3>Початок</h3>
+                    <p>2010 • 148 хв</p>
+                </a>
+
+                <a href="fight_club.html" class="film-card" data-category="fiction">
+                    <img loading="lazy" src="images/fight_club.jpg" alt="Бійцівський клуб">
+                    <h3>Бійцівський клуб</h3>
+                    <p>1999 • 139 хв</p>
+                </a>
+
+                <a href="batman.html" class="film-card" data-category="fiction">
+                    <img loading="lazy" src="images/batman.jpg" alt="Бетмен">
+                    <h3>Бетмен</h3>
+                    <p>2022 • 176 хв</p>
+                </a>
+
+                <a href="oceans.html" class="film-card" data-category="documentary">
+                    <img loading="lazy" src="images/oceans.jfif" alt="Океани">
+                    <h3>Океани</h3>
+                    <p>2009 • 104 хв</p>
+                </a>
+
+                <a href="home.html" class="film-card" data-category="documentary">
+                    <img loading="lazy" src="images/home.jpg" alt="Дім">
+                    <h3>Дім</h3>
+                    <p>2009 • 93 хв</p>
+                </a>
+
+                <a href="shrek.html" class="film-card" data-category="animation">
+                    <img loading="lazy" src="images/shrek.jfif" alt="Шрек">
+                    <h3>Шрек</h3>
+                    <p>2001 • 90 хв</p>
+                </a>
+
+                <a href="walle.html" class="film-card" data-category="animation">
+                    <img loading="lazy" src="images/walle.webp" alt="ВОЛЛ-І">
+                    <h3>ВОЛЛ-І</h3>
+                    <p>2008 • 98 хв</p>
+                </a>
+
+                <a href="ratatouille.html" class="film-card" data-category="animation">
+                    <img loading="lazy" src="images/ratatouille.jpg" alt="Рататуй">
+                    <h3>Рататуй</h3>
+                    <p>2007 • 111 хв</p>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

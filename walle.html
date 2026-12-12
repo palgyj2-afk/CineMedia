@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВОЛЛ-І — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/walle.webp" alt="ВОЛЛ-І">
+
+            <div class="film-info">
+                <h1>ВОЛЛ-І</h1>
+
+                <p class="film-meta">2008 • 98 хв • Мультиплікаційний фільм</p>
+
+                <p class="rating">★ 9.7 / 10</p>
+
+                <p><strong>Режисер:</strong> Ендрю Стентон</p>
+
+                <p><strong>Актори озвучення:</strong> Бен Бертт</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    У далекому майбутньому людство залишило Землю через величезну кількість сміття та забруднення навколишнього середовища. На покинутій планеті залишається маленький робот ВОЛЛ-І, який щодня прибирає відходи та збирає цікаві предмети. Його самотнє життя змінюється після появи сучасного робота на ім'я ЄВА, яка прибула на Землю з важливою місією. ВОЛЛ-І закохується в неї та вирушає слідом за нею у космічну подорож. Попереду на нього чекають несподівані пригоди, нові знайомства та можливість змінити майбутнє всього людства. Мультфільм розповідає про любов, дружбу, самотність та відповідальність людини за свою планету.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="walle">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олена</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Не очікувала, що мультфільм про маленького робота може викликати стільки емоцій. Дуже сподобалися стосунки між ВОЛЛ-І та ЄВОЮ. Дивно, як без великої кількості діалогів вдалося передати стільки почуттів. Деякі моменти були дуже зворушливими, особливо ближче до фіналу. Один із найкращих мультфільмів, які я бачила.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Марія</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Дуже атмосферний мультфільм із цікавою ідеєю. Сподобалося, як автори показали можливе майбутнє нашої планети та проблеми, пов'язані з надмірним споживанням. На початку сюжет розвивається трохи повільно, але згодом стає набагато цікавішим. Після перегляду залишилися приємні враження.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олександр</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Передивився цей мультфільм через багато років і зрозумів, наскільки він насправді глибокий. У дитинстві сприймав його просто як історію про роботів, а зараз звернув увагу на зовсім інші речі. Чудова анімація, музика та дуже щира історія. Особливо подобається те, що мультфільм залишається актуальним навіть сьогодні.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>

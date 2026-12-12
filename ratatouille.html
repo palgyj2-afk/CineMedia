@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рататуй — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/ratatouille.jpg" alt="Рататуй">
+
+            <div class="film-info">
+                <h1>Рататуй</h1>
+
+                <p class="film-meta">2007 • 111 хв • Мультиплікаційний фільм</p>
+
+                <p class="rating">★ 9.3 / 10</p>
+
+                <p><strong>Режисер:</strong> Бред Берд</p>
+
+                <p><strong>Актори озвучення:</strong> Паттон Освальт, Лу Романо, Пітер О'Тул</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    Ремі — маленький щур із надзвичайно розвиненим нюхом і смаком, який мріє стати професійним кухарем. Незважаючи на те, що його родина не розуміє такого захоплення, він продовжує цікавитися кулінарією та експериментувати з різними продуктами. Одного дня Ремі опиняється в Парижі, де знайомиться з молодим працівником ресторану на ім'я Лінгвіні. Разом вони знаходять незвичайний спосіб готувати страви та поступово завойовують прихильність відвідувачів ресторану. Проте їм доводиться приховувати свою таємницю та долати численні труднощі. Мультфільм розповідає про дружбу, талант, наполегливість і важливість віри у власні мрії.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="ratatouille">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Марія</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Дуже атмосферний і затишний мультфільм. Особливо сподобалося, як передали атмосферу Парижа та ресторанної кухні. Історія Ремі надихає не відмовлятися від своїх мрій, навіть якщо інші в тебе не вірять. Після перегляду навіть захотілося приготувати щось незвичайне. Чудовий мультфільм для вечірнього перегляду.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олександр</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Один із найкращих мультфільмів студії Pixar. Тут чудово поєднуються цікавий сюжет, гумор, музика та красиві краєвиди Парижа. Особливо запам'яталася фінальна сцена з ресторанним критиком Антоном Его. Вона дуже добре передає головну ідею мультфільму. Передивлявся його вже декілька разів і щоразу отримував задоволення.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Максим</h3>
+                        <span class="rating">★ 8/10</span>
+                    </div>
+
+                    <p>
+                        Хороший мультфільм із незвичайною історією. Сподобалися персонажі та сцени приготування їжі. Деякі моменти були трохи передбачуваними, але загалом сюжет цікавий. Приємно здивувала якість анімації, яка навіть зараз виглядає дуже добре.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олена</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Обожнюю цей мультфільм ще з дитинства. У ньому є якась особлива атмосфера, завдяки якій хочеться повертатися до нього знову і знову. Дуже подобається музика, французькі вулички та сама історія Ремі. Мультфільм залишає теплі враження та нагадує, що талант може проявитися там, де його зовсім не очікують. Однозначно один із моїх улюблених.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>

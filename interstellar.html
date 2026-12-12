@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтерстеллар — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/interstellar.jpg" alt="Інтерстеллар">
+
+            <div class="film-info">
+                <h1>Інтерстеллар</h1>
+
+                <p class="film-meta">2014 • 169 хв • Художній фільм</p>
+
+                <p class="rating">★ 9.8 / 10</p>
+
+                <p><strong>Режисер:</strong> Крістофер Нолан</p>
+
+                <p><strong>Актори:</strong> Меттью Макконагі, Енн Гетевей</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    У недалекому майбутньому людство опиняється на межі виживання через посухи, пилові бурі та нестачу продовольства. Колишній пілот НАСА Купер разом із групою дослідників вирушає в космічну подорож через червоточину поблизу Сатурна. Їхня головна мета — знайти планету, придатну для життя, та врятувати людство від вимирання. Під час подорожі герої стикаються з невідомими явищами, небезпеками та складними рішеннями, від яких залежить майбутнє людства.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="interstellar">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олександр</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Фільм «Інтерстеллар» справив на мене дуже сильне враження. Це не просто історія про космічні подорожі, а й фільм про любов, надію, родину та віру в майбутнє. Особливо сподобалося те, як режисер поєднав наукову фантастику з людськими почуттями. Космічні сцени виглядають неймовірно красиво та реалістично, а сюжет тримає в напрузі до самого кінця. Окремо хочеться відзначити музику Ганса Циммера, яка чудово передає атмосферу фільму та підсилює емоції під час перегляду. Найбільше мене вразила кінцівка, яка змушує замислитися над цінністю часу та стосунками між близькими людьми. Це один із тих фільмів, які хочеться передивлятися навіть після того, як уже знаєш сюжет.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Андрій</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Мабуть, мій улюблений фільм Крістофера Нолана. Найбільше вразили сцени на інших планетах та те, як у сюжеті показано плин часу. Окремої уваги заслуговує гра Меттью Макконагі. Сцена, в якій він переглядає повідомлення від своїх дітей, просто неймовірна. Майже три години перегляду пролетіли непомітно.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Марія</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Спочатку було трохи складно зрозуміти деякі наукові моменти, але сама історія дуже захопила. Найбільше сподобалися стосунки Купера з його донькою. Не очікувала, що фільм про космос може бути настільки емоційним. Після перегляду ще довго слухала саундтрек. Думаю, згодом обов'язково передивлюся.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Максим</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Передивлявся вже кілька разів і щоразу знаходжу для себе щось нове. Візуальні ефекти, музика, акторська гра та сюжет чудово доповнюють одне одного. Особливо запам'яталася сцена стикування космічних кораблів. Один із небагатьох фільмів, після яких хочеться просто посидіти в тиші та обдумати побачене. Однозначно рекомендую.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>

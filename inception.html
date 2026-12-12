@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Початок — CineMedia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">CineMedia</a>
+
+        <nav class="navigation">
+            <a href="index.html">Головна</a>
+            <a href="index.html?category=fiction">Художні</a>
+            <a href="index.html?category=documentary">Неігрові</a>
+            <a href="index.html?category=animation">Мультиплікаційні</a>
+            <a href="index.html?category=bookmarks">Закладки</a>
+        </nav>
+
+        <input type="search" id="search" placeholder="Пошук фільмів...">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="back-link">← До каталогу</a>
+
+        <section class="film-details">
+
+            <img class="film-poster" src="images/inception.jpg" alt="Початок">
+
+            <div class="film-info">
+                <h1>Початок</h1>
+
+                <p class="film-meta">2010 • 148 хв • Художній фільм</p>
+
+                <p class="rating">★ 9.2 / 10</p>
+
+                <p><strong>Режисер:</strong> Крістофер Нолан</p>
+
+                <p><strong>Актори:</strong> Леонардо Ді Капріо, Джозеф Гордон-Левітт</p>
+
+                <h2>Опис фільму</h2>
+
+                <p class="description">
+                    Домінік Кобб — талановитий спеціаліст, який володіє технологією проникнення у сни інших людей та викрадення інформації з їхньої підсвідомості. Одного дня він отримує незвичайне завдання — не викрасти ідею, а навпаки, закласти її у свідомість людини. Для виконання цієї місії Кобб збирає команду професіоналів, разом із якими вирушає у складну подорож кількома рівнями сновидінь. Проте минуле головного героя та його власні спогади ставлять під загрозу успіх операції. Поступово межа між реальністю та сном стає дедалі менш помітною.
+                </p>
+
+                <button class="button" id="bookmark-button" data-film="inception">
+                    Додати до закладок
+                </button>
+            </div>
+
+        </section>
+
+        <section class="reviews">
+            <h2>Відгуки користувачів</h2>
+
+            <div id="reviews-list">
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Марія</h3>
+                        <span class="rating">★ 8/10</span>
+                    </div>
+
+                    <p>
+                        Місцями було досить складно зрозуміти, що саме відбувається, особливо коли герої переходили між різними рівнями сновидінь. Але сама ідея фільму дуже цікава. Сподобалася гра Леонардо Ді Капріо та візуальні ефекти. Думаю, цей фільм потрібно подивитися хоча б двічі, щоб повністю зрозуміти сюжет і помітити всі деталі.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олександр</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Один із найкращих фільмів Нолана. Дуже сподобалася сама концепція снів усередині інших снів. Особливо вразило те, як режисер поєднав кілька сюжетних ліній, які відбуваються одночасно. Музика Ганса Циммера чудово підсилює напругу, а фінальна сцена залишає багато простору для власних припущень. Навіть після кількох переглядів фільм не втрачає своєї цікавості.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Андрій</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Дуже незвичайний сюжет, який змушує уважно стежити за кожною сценою. Найбільше запам'яталася сцена в готелі з відсутністю гравітації. Акторський склад теж чудовий. Єдине, що на початку було забагато пояснень, але далі фільм повністю захопив мою увагу.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Максим</h3>
+                        <span class="rating">★ 10/10</span>
+                    </div>
+
+                    <p>
+                        Після першого перегляду ще довго думав над кінцівкою та читав різні теорії щодо сюжету. Подобається, що режисер не дає однозначної відповіді на всі питання. Кожна деталь має своє значення, а під час повторного перегляду помічаєш багато нового. Для мене це один із найцікавіших науково-фантастичних фільмів.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <h3>Олена</h3>
+                        <span class="rating">★ 9/10</span>
+                    </div>
+
+                    <p>
+                        Спочатку думала, що фільм буде занадто складним для сприйняття, але історія поступово захопила. Особливо сподобалася особиста історія головного героя та його стосунки з родиною. Завдяки цьому фільм має не лише цікавий фантастичний сюжет, а й емоційну складову. Окремо хочеться відзначити музику та красиві кадри.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Залишити відгук</h2>
+
+            <form id="review-form">
+
+                <label for="rating-select">Ваша оцінка</label>
+
+                <select id="rating-select" required>
+                    <option value="">Оберіть оцінку</option>
+                    <option value="10">10</option>
+                    <option value="9">9</option>
+                    <option value="8">8</option>
+                    <option value="7">7</option>
+                    <option value="6">6</option>
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+
+                <textarea id="review-text" placeholder="Напишіть свій відгук про фільм..." required></textarea>
+
+                <button type="submit" class="button">
+                    Опублікувати відгук
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 CineMedia</p>
+        <p>Електронна бібліотека фільмів</p>
+    </footer>
+
+    <script src="js/film.js"></script>
+
+</body>
+</html>
+
+
